@@ -1,10 +1,10 @@
 ## Что такое клиент и сервер?
 
-<img src="https://zametkinapolyah.ru/wp-content/uploads/2016/07/client-server.jpg" alt="Client-server model" align="right" />
-
 Сегодня мы поговорим о том, как работают приложения и сайты в сети Интернет, да и вообще в любой компьютерной сети. <br>
 В основе работы приложения лежит так называемая **модель взаимодействия клиент-сервер**, которая позволяет разделять функционал и вычислительную нагрузку между клиентскими приложениями (заказчиками услуг) и серверными приложениями (поставщиками услуг).
 <br>
+<img src="https://zametkinapolyah.ru/wp-content/uploads/2016/07/client-server.jpg" alt="Client-server model" />
+
 В данной концепции участвуют две стороны: **клиент** и **сервер**. <br>
 Здесь всё как в жизни: **клиент** – это заказчик той или иной услуги, а **сервер** – поставщик услуг. <br>
 Клиент и сервер физически представляют собой программы, например, типичным клиентом является браузер. В качестве сервера можно привести следующие примеры: все HTTP сервера (в частности Apache), MySQL сервер.
@@ -125,5 +125,5 @@ Google.com — это доменное имя поисковой системы 
 ## Useful links
 
 1. <a href="https://medium.com/@selmanb/osi-model-a-concept-that-not-only-techies-need-to-know-about-f5067b8538e5"> OSI model on English </a>
-2. <a href="https://zametkinapolyah.ru/servera-i-protokoly/o-modeli-vzaimodejstviya-klient-server-prostymi-slovami-arxitektura-klient-server-s-primerami.html"> Klient-server model </a>
+2. <a href="https://zametkinapolyah.ru/servera-i-protokoly/o-modeli-vzaimodejstviya-klient-server-prostymi-slovami-arxitektura-klient-server-s-primerami.html"> Client-server model </a>
 3. <a href="https://zametkinapolyah.ru/veb-programmirovanie/servernoe-programmirovanie-server-apache/osnovy-interneta-chast-1-sem-urovnej-modeli-osi-princip-raboty-etalonnoj-modeli.html#_____OSI"> OSI model on Russian</a>
