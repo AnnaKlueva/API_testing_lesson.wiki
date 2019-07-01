@@ -22,16 +22,16 @@ Google.com — это доменное имя поисковой системы 
 Также OSI играет роль в создании новых сетевых протоколов, так как служит эталоном взаимодействия.
 <p> OSI состоит из 7 блоков (уровней): 
 
-7 Приложений <br>
-6 Представления<br>
-5 Сеансовый <br>
-4 Транспортный <br>
-3 Сетевой <br>
-2 Канальный <br>
-1 Физический <br>
+7 Приложений (Application Layer) <br>
+6 Представления (Presentation Layer)<br>
+5 Сеансовый (Session Layer)<br>
+4 Транспортный (Transport Layer) <br>
+3 Сетевой (Network Layer)<br>
+2 Канальный (Data Link Layer) <br>
+1 Физический (Physical Layer) <br>
 
 </p>
-<p>![OSI model](http://infocisco.ru/articles/OSI.png)</p>
+<p><img src="https://miro.medium.com/max/700/1*rJz9MQIoEhZFEgQN6Gw5rg.png" alt="OSI model" align="right" /></p>
 
 <h3> Прикладной уровень </h3>
 
