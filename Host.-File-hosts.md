@@ -9,8 +9,9 @@
 Сегодня данный файл практически не используется, его функции выполняет служба DNS, преобразующая "имя в адрес" и "адрес в имя". Тем не менее его использование возможно и сегодня.</p>
 
 <p>
-Example:
-![Hosts file example](https://helpdeskgeek.com/wp-content/pictures/2019/09/hosts-file-example.png)
+Example:<br>
+<img src="https://helpdeskgeek.com/wp-content/pictures/2019/09/hosts-file-example.png)" alt="Hosts file example"/>
+
 </p>
 
 ### Где располагается файл hosts
