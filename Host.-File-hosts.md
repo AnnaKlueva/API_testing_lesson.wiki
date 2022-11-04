@@ -16,7 +16,8 @@ Example:
 ### Где располагается файл hosts
 Месторасположения файла hosts зависит от ОС:
 
-Windows 7-11 — c:\windows\system32\drivers\etc\hosts;
-Linux, Unix, BSD — /etc/hosts;
-MacOS — /private/etc/hosts.
+* Windows 7-11 — c:\windows\system32\drivers\etc\hosts;
+* Linux, Unix, BSD — /etc/hosts;
+* MacOS — /private/etc/hosts.
+
 Файл hosts — это системный файл, для его редактирования нужны права администратора.
