@@ -10,7 +10,7 @@
 
 <p>
 Example:
-
+![Hosts file example](https://helpdeskgeek.com/wp-content/pictures/2019/09/hosts-file-example.png)
 </p>
 
 ### Где располагается файл hosts
